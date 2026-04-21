@@ -1,0 +1,4 @@
+# Streamlit config
+# Disable file watching to avoid optional dependency import issues
+# (e.g., transformers attempting to import torchvision).
+server.fileWatcherType = "none"
