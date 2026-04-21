@@ -1,0 +1,33 @@
+# Minimal set for CSV -> Deep Lake vector ingestion (Python 3.10)
+
+python-dotenv==1.2.2
+nest-asyncio==1.6.0
+
+deeplake==3.9.52
+
+# Deep Lake 3.9.x is not compatible with NumPy 2.x
+numpy==1.26.4
+
+llama-index-core==0.14.20
+llama-index-vector-stores-deeplake==0.5.0
+llama-index-retrievers-bm25
+
+# CSV loading via LlamaIndex
+llama-index-readers-file==0.5.4
+pandas==2.2.3
+
+# Embedding backends
+llama-index-embeddings-huggingface==0.7.0
+sentence-transformers==5.4.1
+
+# Optional: only required if you run with --embed-backend openai
+llama-index-embeddings-openai==0.6.0
+openai>=1.0.0
+
+# Evaluation
+ragas
+datasets
+langchain-openai
+
+# UI
+streamlit
